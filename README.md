@@ -6,3 +6,4 @@ Personal study notes, visual diagrams, and reference links following the [AI Gua
 
 - **Week 1**
   - [LLM01:2025 — Prompt Injection](./week-01/llm01-prompt-injection.md)
+  - [LLM02:2025 — Sensitive Information Disclosure](./week-01/llm02-sensitive-information-disclosure.md)
