@@ -1,6 +1,6 @@
 # AI Guardrails & Evals Engineer — 8-Week Roadmap Notes
 
-Personal study notes, visual diagrams, and reference links from the **AI Guardrails & Evals Engineer: Free 8-Week Roadmap**.
+Personal study notes, visual diagrams, and reference links following the [AI Guardrails & Evals Engineer: Free 8-Week Roadmap](https://docs.google.com/document/d/1dOKe4vvRp76YUBvz5wKMJ2iDnjehs64haI01ZQWctQ8/edit?usp=sharing).
 
 ## Progress
 
